@@ -2,3 +2,4 @@ This is auto encoder demo for CNN, the following snapshot show the input and out
 
 VGG-Face2 dataset
 
+![](https://github.com/bewithme/dl4j-zoo-modelx-model/blob/master/snapshot/cae-40770.jpg)
